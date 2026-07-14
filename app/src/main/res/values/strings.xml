@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">记账本</string>
+
+    <!-- Login -->
+    <string name="login_title">欢迎回来</string>
+    <string name="login_subtitle">登录以继续管理您的财务</string>
+    <string name="username">用户名</string>
+    <string name="password">密码</string>
+    <string name="remember_password">记住密码</string>
+    <string name="login">登 录</string>
+    <string name="no_account">还没有账号？</string>
+    <string name="register_now">立即注册</string>
+
+    <!-- Register -->
+    <string name="register_title">创建账号</string>
+    <string name="register_subtitle">注册开始记账之旅</string>
+    <string name="confirm_password">确认密码</string>
+    <string name="email">邮箱（选填）</string>
+    <string name="register">注 册</string>
+    <string name="have_account">已有账号？</string>
+    <string name="login_now">立即登录</string>
+
+    <!-- Main -->
+    <string name="tab_dashboard">仪表盘</string>
+    <string name="tab_records">明细</string>
+    <string name="tab_statistics">统计</string>
+    <string name="logout">退出登录</string>
+
+    <!-- Dashboard -->
+    <string name="month_income">本月收入</string>
+    <string name="month_expense">本月支出</string>
+    <string name="month_balance">本月结余</string>
+    <string name="recent_records">最近交易</string>
+    <string name="quick_add_expense">记支出</string>
+    <string name="quick_add_income">记收入</string>
+
+    <!-- Add Record -->
+    <string name="add_record">添加记录</string>
+    <string name="expense">支出</string>
+    <string name="income">收入</string>
+    <string name="amount">金额</string>
+    <string name="category">分类</string>
+    <string name="date">日期</string>
+    <string name="note">备注（选填）</string>
+    <string name="save">保 存</string>
+
+    <!-- Statistics -->
+    <string name="expense_breakdown">支出分类占比</string>
+    <string name="monthly_comparison">月度收支对比</string>
+    <string name="no_data">暂无数据</string>
+</resources>

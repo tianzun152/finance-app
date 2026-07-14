@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary -->
+    <color name="primary">#00897B</color>
+    <color name="primary_dark">#00695C</color>
+    <color name="primary_light">#B2DFDB</color>
+
+    <!-- Accent -->
+    <color name="accent">#FFA000</color>
+    <color name="accent_light">#FFE082</color>
+
+    <!-- Status Colors -->
+    <color name="income_color">#43A047</color>
+    <color name="expense_color">#E53935</color>
+    <color name="balance_positive">#1B5E20</color>
+    <color name="balance_negative">#B71C1C</color>
+
+    <!-- Background -->
+    <color name="bg_light">#F5F5F5</color>
+    <color name="bg_white">#FFFFFF</color>
+    <color name="bg_card">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <!-- Divider -->
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Category Colors -->
+    <color name="cat_dining">#FF6384</color>
+    <color name="cat_transport">#36A2EB</color>
+    <color name="cat_shopping">#FFCE56</color>
+    <color name="cat_entertainment">#4BC0C0</color>
+    <color name="cat_medical">#FF9F40</color>
+    <color name="cat_education">#7B68EE</color>
+    <color name="cat_home">#2E8B57</color>
+    <color name="cat_salary">#9966FF</color>
+    <color name="cat_parttime">#20B2AA</color>
+    <color name="cat_investment">#DAA520</color>
+    <color name="cat_redpacket">#FF6B6B</color>
+    <color name="cat_other">#90A4AE</color>
+</resources>
